@@ -3,8 +3,13 @@ This is a list of commands available in PME
 
 Command | Aliases | Permission(s) | Description | Default
 :---: | --- | --- | --- | :---:
-**Nick** | name, nickname | pmessentials.nick  pmessentials.nick.color  pmessentials.nick.custom  pmessentials.nick.other | Allows you to set a custom name. [More info](https://github.com/pmessentials/PMEssentials/wiki/Nick-command) | Yes
-**Heal** | | pmessentials.heal  pmessentials.heal.other | Heals you or someone else. | No
-**Feed** | | pmessentials.feed  pmessentials.feed.other | Feeds you or someone else. | No
+**/nick** | /name, /nickname | pmessentials.nick  pmessentials.nick.color  pmessentials.nick.custom  pmessentials.nick.other | Allows you to set a custom name. [More info](https://github.com/pmessentials/PMEssentials/wiki/Nick-command) | Yes
+**/heal** | | pmessentials.heal  pmessentials.heal.other | Heals you or someone else. | No
+**/feed** | | pmessentials.feed  pmessentials.feed.other | Feeds you or someone else. | No
+**/gamemode** | /gm | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.survival  pmessentials.gamemode.creative  pmessentials.gamemode.adventure  pmessentials.gamemode.spectator | Change someone's gamemode | No
+**/gms** | | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.survival | Sets someone to survival | No
+**/gmc** | | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.creative | Sets someone to creative | No
+**/gma** | | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.adventure | Sets someone to adventure | No
+**/gmspc** | /gmv | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.spectator | Sets someone to spectator | No
 
 Working on more commands...
