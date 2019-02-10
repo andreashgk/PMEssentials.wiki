@@ -3,6 +3,8 @@ This is a list of commands available in PME
 
 Command | Aliases | Permission(s) | Description | Default
 :---: | --- | --- | --- | :---:
+**/realname** | | pmessentials.realname | Check someone's real username | Yes
+**/usage** | /howtouse | pmessentials.usage | Check a command's usage | Yes
 **/nick** | /name  /nickname | pmessentials.nick  pmessentials.nick.color  pmessentials.nick.custom  pmessentials.nick.other | Allows you to set a custom name. [More info](https://github.com/pmessentials/PMEssentials/wiki/Nick-command) | No
 **/heal** | | pmessentials.heal  pmessentials.heal.other | Heals you or someone else. | No
 **/feed** | | pmessentials.feed  pmessentials.feed.other | Feeds you or someone else. | No
