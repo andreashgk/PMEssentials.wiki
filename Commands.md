@@ -11,5 +11,6 @@ Command | Aliases | Permission(s) | Description | Default
 **/gmc** | | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.creative | Sets someone to creative | No
 **/gma** | | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.adventure | Sets someone to adventure | No
 **/gmspc** | /gmv | pmessentials.gamemode  pmessentials.gamemode.other  pmessentials.gamemode.spectator | Sets someone to spectator | No
+**/i** | | pmessentials.i | Gives an item to you | No
 
 Working on more commands...
