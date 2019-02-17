@@ -17,5 +17,6 @@ Command | Aliases | Permission(s) | Description | Default
 **/i** | | pmessentials.i | Gives an item to you | No
 **/size** | /scale | pmessentials.size  pmessentials.size.other | Resizes a player | No
 **/powertool** | /pt | pmessentials.powertool  pmessentials.powertool.set  pmessentials.powertool.use | Easily run commands using items! | No
+**/fly** | | pmessentials.fly  pmessentials.fly.other | Toggle fligt mode for a player | No
 
 Working on more commands...
