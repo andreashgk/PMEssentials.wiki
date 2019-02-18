@@ -18,6 +18,6 @@ Command | Aliases | Permission(s) | Description | Default
 **/size** | /scale | pmessentials.size  pmessentials.size.other | Resizes a player | No
 **/powertool** | /pt | pmessentials.powertool  pmessentials.powertool.set  pmessentials.powertool.use | Easily run commands using items! | No
 **/fly** | | pmessentials.fly   pmessentials.fly.other | Toggle flight mode for a player | No
-**/vanish** | /v, /invis | pmessentials.vanish  pmessentials.vanish.other  pmessentials.vanish.see | Go invisible | No
+**/vanish** | /v  /invis | pmessentials.vanish  pmessentials.vanish.other  pmessentials.vanish.see | Go invisible | No
 
 Working on more commands...
