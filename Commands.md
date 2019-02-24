@@ -21,5 +21,6 @@ Command | Aliases | Permission(s) | Description | Default
 **/fly** | | pmessentials.fly   pmessentials.fly.other | Toggle flight mode for a player | No
 **/vanish** | /v  /invis | pmessentials.vanish  pmessentials.vanish.other  pmessentials.vanish.see | Go invisible | No
 **/speed** | /velocity | pmessentials.speed  pmessentials.speed.other | change your speed | No
+**/godmode** | /god | pmessentials.godmode  pmessentials.godmode.other | toggle godmode | No
 
 Working on more commands...
