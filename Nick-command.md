@@ -1,3 +1,0 @@
-**Nick** command
-
-Allows you to set a nickname for you or for someone else. You can only change someone's nick if you have the *pmessentials.nick.other* permission. With the *pmessentials.nick.color* permission you can use color codes and *pmessentials.nick.custom* allows you to set a nickname that different from your name. If the last permission is not given, a player can only color and capitalize their name
